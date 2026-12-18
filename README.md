@@ -44,3 +44,7 @@ src/
 ## Repository
 
 <https://github.com/N9601/Skyscanner-Rebuild>
+
+---
+
+Repo maintained by [G Nandakishore Reddy](https://www.nandakishore.dev) · more projects at [nandakishore.dev](https://www.nandakishore.dev)
